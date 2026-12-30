@@ -4,7 +4,7 @@ App de Android para llevar el calendario menstrual: regla, días fértiles, rela
 
 ## Instalar
 
-1. En el móvil (Android 8 o posterior), descarga el archivo `.apk` de la [última versión](https://github.com/Omar-IA/afrodita/releases/latest).
+1. En el móvil (Android 8 o posterior), descarga [afrodita-1.2.apk](https://github.com/Omar-IA/afrodita/raw/main/afrodita-1.2.apk).
 2. Ábrelo y acepta instalar apps desde el navegador si Android te lo pide.
 
 Para actualizar, entra en Ajustes dentro de la app y pulsa «Buscar actualización». Tus datos se conservan.
